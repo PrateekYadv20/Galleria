@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Android 11 and lower. Lock Folder stays on this phone only: its files and password are never backed up. -->
+<full-backup-content>
+    <exclude domain="file" path="locked/" />
+    <exclude domain="sharedpref" path="lock_folder.xml" />
+</full-backup-content>

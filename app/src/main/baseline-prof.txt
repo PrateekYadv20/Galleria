@@ -1,0 +1,5 @@
+# Galleria's baseline profile: everything in the app's own package is startup- and hot-path code
+# (the gallery grid, the viewer, the image fetcher), so ART compiles it ahead of time instead of
+# interpreting it during the first launches. Compose, Coil and the other libraries ship their own.
+HSPLcom/prateek/galleria/**->**(**)**
+Lcom/prateek/galleria/**;
